@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#9f2f5f">
+  <meta name="description" content="Um pedido de namoro romântico e divertido.">
+  <title>Um pedido especial 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-hearts" aria-hidden="true">
+    <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+  </div>
+
+  <main class="page">
+    <section class="card" id="mainCard" aria-live="polite">
+      <div class="proposal" id="proposal">
+        <div class="hero-heart" aria-hidden="true">♥</div>
+        <p class="eyebrow">Tenho uma pergunta importante...</p>
+        <h1>Quer namorar comigo?</h1>
+        <p class="message">Prometo te fazer feliz, cuidar de você e te amar todos os dias.</p>
+
+        <div class="actions" id="actions">
+          <button class="button button--yes" id="yesButton" type="button">
+            Sim <span aria-hidden="true">💖</span>
+          </button>
+          <button class="button button--no" id="noButton" type="button" aria-label="Não aceitar o pedido">
+            Não <span aria-hidden="true">😢</span>
+          </button>
+        </div>
+        <p class="hint" id="hint">Escolha com o coração.</p>
+      </div>
+
+      <div class="celebration" id="celebration" hidden>
+        <div class="celebration__icon" aria-hidden="true">💞</div>
+        <p class="eyebrow">É oficial!</p>
+        <h2>Parabéns, estamos namorando! 💖</h2>
+        <p class="celebration__love">Te amo, amor.</p>
+        <p class="message">Agora não tem mais volta. Você oficialmente aceitou ser o amor da minha vida.</p>
+        <button class="button button--again" id="resetButton" type="button">Responder de novo</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="effects" id="effects" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
